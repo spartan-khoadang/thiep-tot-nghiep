@@ -358,7 +358,6 @@ button,.btn{font:inherit; cursor:pointer; border:0; border-radius:999px; padding
       <a class="btn primary" id="map" target="_blank" rel="noopener">Chỉ đường</a>
       <button class="ghost" id="copy">Sao chép địa chỉ</button>
     </div>
-    <button class="ghost" id="restart" style="align-self:center">Quay về đầu</button>
     <p class="toast" id="toast" aria-live="polite"></p>
   </section>
 </main>
@@ -369,15 +368,17 @@ const CFG = {
   me: 'anh',              // cách người gửi tự xưng
   you: 'Nhi',              // cách gọi người nhận
   cardName: 'Ngọc Nhi',   // tên ghi sau "Thương mời:" trên thiệp
-  // Nội dung thư tay (TẠM, sẽ thay bằng nội dung thật). Xuống dòng bằng Enter.
+  // Nội dung thư tay. Xuống dòng bằng Enter.
   letter:
-`Gửi {you},
+`Thương gửi em yêu của anh,
 
-Bốn năm đại học trôi qua nhanh hơn {me} tưởng. Có những hôm deadline dồn dập, có những hôm mệt chẳng muốn nói gì, và lần nào {you} cũng ở đó.
+Cảm ơn em đã đến, đồng hành cùng anh trong suốt bảy năm qua, từ những ngày đầu tụi mình còn làm bạn cho đến khi anh may mắn trở thành một phần trong cuộc sống của em.
 
-Ngày tốt nghiệp sắp tới, {me} chỉ mong có {you} ở bên cạnh.
+Trên chặng đường ấy, chúng ta đã trải qua biết bao cung bậc cảm xúc. Có những khi anh căng thẳng, mệt mỏi, chẳng muốn nói chuyện, và lúc nào em cũng ở đó. Hay có những ngày anh và em cùng chia sẻ với nhau mọi chuyện trên đời. Và sau mỗi lần như vậy, anh lại càng trân trọng em hơn, nhận ra em đã thương và chấp nhận con người anh nhiều đến thế nào.
 
-Thương {you},
+Ngày tốt nghiệp sắp đến, trong ngày đặc biệt đó, anh chỉ mong có em ở bên cạnh. Em đến cùng anh nhé.
+
+Thương em.
 Khoa`,
   meLabel: 'CAPRICORN',          // nhãn chòm sao của người gửi
   youLabel: 'TAURUS',       // nhãn chòm sao của người nhận
@@ -464,7 +465,6 @@ Khoa`,
   seal.addEventListener('contextmenu', e => e.preventDefault());
   seal.addEventListener('click', e => { if(e.detail === 0) openLetter(); }); // bàn phím
   function resetHeart(){ opened = false; p = 0; holding = false; seal.classList.remove('burst','holding'); seal.style.setProperty('--p', 0); }
-  $('restart').onclick = () => { try { location.reload(); } catch(_) { go(0); } };
   function openLetter(){
     if(opened) return; opened = true;
     seal.style.setProperty('--p', 100);
