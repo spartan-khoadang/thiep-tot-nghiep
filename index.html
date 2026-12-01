@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Thiệp tốt nghiệp Đăng Khoa</title>
-<meta name="description" content="Thư mời dự lễ tốt nghiệp của Khoa — 11H, 06/12/2026, 227 Nguyễn Văn Cừ, TP.HCM">
+<meta name="description" content="Thư mời dự lễ tốt nghiệp của Khoa — 10H30, 06/12/2026, 227 Nguyễn Văn Cừ, TP.HCM">
 <meta property="og:title" content="Thư mời tốt nghiệp của Khoa">
 <meta property="og:description" content="Có một lá thư đang chờ bạn mở">
 <style>
@@ -136,6 +136,8 @@ button,.btn{font:inherit; cursor:pointer; touch-action:manipulation; -webkit-tap
 .card .when i{font-style:normal; font-weight:300; color:#b5b5b5}
 .card .venue{font-weight:600; font-size:14.5px; margin-top:18px}
 .card .addr{color:#7a7a7a; font-size:13.5px}
+.card .phone{margin-top:12px; color:#7a7a7a; font-size:13.5px}
+.card .phone a{color:#1c1c1c; font-weight:600; text-decoration:none; white-space:nowrap; font-variant-numeric:tabular-nums}
 .count{display:flex; justify-content:center; gap:16px; font-variant-numeric:tabular-nums; color:var(--muted)}
 .count div{display:grid}
 .count b{font-family:var(--display); font-size:22px; font-weight:600; color:var(--gold-soft)}
@@ -246,8 +248,9 @@ button,.btn{font:inherit; cursor:pointer; touch-action:manipulation; -webkit-tap
       </div>
       <p class="thanmoi">Thân mời: <span class="guest" id="guestOut">bạn</span></p>
       <p class="to">đến dự lễ tốt nghiệp của Khoa</p>
-      <p class="when"><span>06 DECEMBER, 2026</span><span>11H – 12H30</span></p>
+      <p class="when"><span>06 DECEMBER, 2026</span><span>10H30 – 12H</span></p>
       <div id="addr"><p class="venue">227 Nguyễn Văn Cừ</p><p class="addr">Phường Chợ Quán, TP.HCM</p></div>
+      <p class="phone">Liên hệ Khoa: <a href="tel:0373430967">0373 430 967</a></p>
     </div>
     <div class="count" id="count" aria-live="off">
       <div><b id="cd">–</b><span>ngày</span></div>
@@ -333,7 +336,7 @@ button,.btn{font:inherit; cursor:pointer; touch-action:manipulation; -webkit-tap
   $('toCard').onclick = () => go(3);
 
   // Step 3
-  const TARGET = Date.UTC(2026, 11, 6, 4, 0, 0); // 11:00 giờ Việt Nam
+  const TARGET = Date.UTC(2026, 11, 6, 3, 30, 0); // 10:30 giờ Việt Nam
   const ADDR = '227 Nguyễn Văn Cừ, Phường Chợ Quán, TP.HCM';
   const title = 'Lễ tốt nghiệp của Huỳnh Đăng Khoa';
   $('map').href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('227 Nguyễn Văn Cừ, Quận 5, TP. Hồ Chí Minh');
